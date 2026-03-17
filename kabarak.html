@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kabarak University</title>
+    <!--INTERNAL CSS-->
+    
+
+    <style>
+        h2{
+            color: #00008b;
+            border-bottom: 2px solid #080000;
+            font-family: "Tahoma";
+        }
+       #my_choice{
+        color: #8A2E2E;
+        font-style: oblique;
+        background-color: #f6fff6;
+       }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body style = "margin: 7.5%; background-image: url(background.jpeg)">
+    <h1 style = "color: #660000; border-bottom: dashed 2px #660000; padding: 5px">KABARAK UNIVERSITY</h1><!--Inline CSS-->
+    
+    <h2>About</h2>
+    <h3>History</h3>
+    <p  id="my_choice">Kabarak University is a private, chartered <strong>Christian institution</strong> of higher learning located near Nakuru, Kenya, that provides education based on strong moral principles. It was founded in 2000 by Kenya's second President, the late Hon. Daniel T. Arap Moi. </p>
+    <h3 id="my_choice">Location</h3>
+    <p>Kabarak University is located near Nakuru, Kenya, in the <i>Rift Valley region.</i></p>
+    <h2>Academic Programs</h2>
+    <p id="my_choice">Academic Programs in Kabarak University are spread across the following <u>seven schools</u>: </p>
+    <ol>
+        <li>Education Humanities and Social Sciences</li>
+        <li>Science Engineering and Technology</li>
+        <li class="my_class">Business and Economics</li>
+        <li>Pharmacy</li>
+        <li>Music and Media</li>
+        <li>Medicine and Health Sciences</li>
+        <li>Law</li>
+    </ol>
+    <h3 class="my_class">Schools</h3>
+    <h2 style = "font-style: oblique">Accommodation</h2>
+    <h3 id="my_choice"> Hostels</h3>
+    <!--THIS IS A TABLE-->
+    <table  border="1"; style = "background: #660000; color: white">
+        <tr>
+            <th>Hostel Category</th>
+            <th>#</th>
+            <th>Name</th>
+            <th>Population</th>
+        </tr>
+        <tr>
+            <td rowspan="4" style = "background: yellow; color: black">Men's Hostel </td>
+            <td>1</td>
+            <td style = "background-color: red">Elementaita</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            
+            <td>2</td>
+            <td style = "background-color: blue">Baringo</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            
+            <td>3</td>
+            <td style = "background: black; color: white">Turkana</td>
+            <td>250</td>
+        </tr>
+        <tr>
+           
+            <td>4</td>
+            <td>Bogoria</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td rowspan="4" style = "background: purple; color: black">Ladies Hostel </td>
+            <td>1</td>
+            <td style = "background: green">Kabon</td>
+            <td>130</td>
+        </tr>
+        <tr>
+            
+            <td>2</td>
+            <td>Lena Moi</td>
+            <td>130</td>
+        </tr>
+        <tr>
+            
+            <td>3</td>
+            <td>Sote A</td>
+            <td>130</td>
+        </tr>
+        <tr>
+            
+            <td>4</td>
+            <td>Sote B</td>
+            <td>130</td>
+        </tr>
+    </table>
+    <!--EXERCISE
+    <table border="1" cellspacing="0" cellpadding="10">
+    <tr>
+        <th rowspan="2">A</th>
+        <th>B</th>
+        <th colspan="2">C</th>  
+    </tr>
+    <tr>
+        
+        <td rowspan="2">E</td>
+        <td>F</td>   
+        <td rowspan="2">H</td>
+    </tr>
+    <tr>
+        <td>D</td>
+        <td>G</td>   
+        
+
+    </tr>
+    </table>
+    -->
+    <!--<table border="1" align="auto" cellpadding="10" cellspacing="0">
+        <tr>
+            <th>Hostel</th>
+            <th>#</th>
+            <th>Name</th>
+            <th>Population</th>
+        </tr>
+        
+  <tr>
+            <th rowspan="4">Men Hostel</th>
+            <td>1</td>
+            <td>Elementaita</td>
+            <td>250</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Baringo</td>
+            <td>250</td>
+         </tr>
+            <tr>
+                <td>3</td>
+                <td>Turkana</td>
+                <td>250</td>
+            </tr>
+            <tr>
+                    <td>4</td>
+                    <td>Bogoria</td>
+                    <td>250</td>
+            </tr>
+<tr>
+    <th rowspan="4">Ladies Hostel</th>
+    <td>1</td>
+    <td>Kabon</td>
+    <td>130</td>
+</tr>
+<tr>
+    <td>2</td>
+    <td>Lena Moi</td>
+    <td>130</td>
+</tr>
+<tr>
+    <td>3</td>
+    <td>Sote A</td>
+    <td>130</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td>Sote B</td>
+    <td>130</td>
+</table>
+-->
+    <h2 id="my_choice">Contact Us</h2>
+    <form style = "background: lightblue">
+        <h3>Contacts Form</h3>
+        <hr>
+        <label for="email">Email</label>
+        <input type="email" required> <br><br>
+
+        <label for="phone">Phone</label>
+        <input type="text" required><br><br>
+
+        <label for="message">message</label>
+        <textarea></textarea><br><br>
+
+        
+        <input type="submit" value="Send"><br><br>
+
+
+
+    </form>
+    <h3 class="my_class">Games</h3>
+</body>
+</html>
